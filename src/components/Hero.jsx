@@ -20,7 +20,7 @@ function Tile({ to, src, alt, index, className = "", imgClass = "object-cover" }
         alt=""
         className={`h-full w-full rounded-md transition-transform duration-500 group-hover:-rotate-2 group-hover:scale-105 ${imgClass}`}
       />
-      <span className="absolute -bottom-5 right-0 hidden font-mono sm:block text-[0.65rem] font-normal tracking-normal text-muted">
+      <span className="absolute -bottom-5 right-0 hidden font-sans font-medium sm:block text-[0.65rem] font-normal tracking-normal text-muted">
         {index}
       </span>
     </Link>
@@ -33,7 +33,7 @@ function Hero() {
       <SiteNav tone="dark" />
 
       <section className="mx-auto max-w-page px-6 pt-12 sm:px-10 sm:pt-16">
-        <div className="flex justify-between font-mono text-[0.7rem] uppercase leading-relaxed tracking-[0.08em] text-muted">
+        <div className="flex justify-between font-sans font-medium text-[0.7rem] uppercase leading-relaxed tracking-[0.1em] text-muted">
           <p>
             Product design
             <br />
@@ -81,13 +81,13 @@ function Hero() {
             <div className="mt-8 flex flex-wrap gap-3">
               <a
                 href="#work"
-                className="inline-flex items-center gap-2 rounded-md bg-ink px-4 py-2.5 font-mono text-xs uppercase tracking-[0.08em] text-paper hover:bg-accent"
+                className="inline-flex items-center gap-2 rounded-md bg-ink px-4 py-2.5 font-sans font-medium text-xs uppercase tracking-[0.1em] text-paper hover:bg-accent"
               >
                 Selected work ↓
               </a>
               <Link
                 to="/about"
-                className="inline-flex items-center gap-2 rounded-md border border-ink/25 px-4 py-2.5 font-mono text-xs uppercase tracking-[0.08em] hover:border-ink"
+                className="inline-flex items-center gap-2 rounded-md border border-ink/25 px-4 py-2.5 font-sans font-medium text-xs uppercase tracking-[0.1em] hover:border-ink"
               >
                 About me ↗
               </Link>

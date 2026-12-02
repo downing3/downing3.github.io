@@ -45,7 +45,7 @@ function SiteNav({ tone = "dark", overlay = false }) {
               <NavLink
                 to={l.to}
                 className={({ isActive }) =>
-                  `link-underline font-mono text-xs uppercase tracking-[0.08em] ${text} ${isActive || isWorkActive(l.to) ? "" : "opacity-80 hover:opacity-100"}`
+                  `link-underline font-sans font-medium text-xs uppercase tracking-[0.1em] ${text} ${isActive || isWorkActive(l.to) ? "" : "opacity-80 hover:opacity-100"}`
                 }
                 aria-current={isWorkActive(l.to) ? "page" : undefined}
               >
@@ -57,7 +57,7 @@ function SiteNav({ tone = "dark", overlay = false }) {
             <a
               href={resume}
               download="naomidowning-resume.pdf"
-              className={`rounded-md border px-3 py-1.5 font-mono text-xs uppercase tracking-[0.08em] transition-colors ${
+              className={`rounded-md border px-3 py-1.5 font-sans font-medium text-xs uppercase tracking-[0.1em] transition-colors ${
                 light
                   ? "border-white/50 text-white hover:bg-white hover:text-ink"
                   : "border-ink/30 text-ink hover:bg-ink hover:text-paper"
@@ -70,7 +70,7 @@ function SiteNav({ tone = "dark", overlay = false }) {
 
         <button
           type="button"
-          className={`font-mono text-xs uppercase tracking-[0.08em] md:hidden ${text}`}
+          className={`font-sans font-medium text-xs uppercase tracking-[0.1em] md:hidden ${text}`}
           aria-expanded={open}
           aria-controls="mobile-menu"
           onClick={() => setOpen(!open)}
