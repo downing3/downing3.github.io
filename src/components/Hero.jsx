@@ -75,9 +75,8 @@ function Hero() {
           <p className="eyebrow text-muted lg:col-span-3">[ Hello ]</p>
           <div className="lg:col-span-8">
             <p className="font-display text-3xl font-medium leading-[1.12] tracking-[-0.03em] sm:text-[2.6rem]">
-              I build things end to end, from the research to the interface to the code under it. With a computer science
-              degree from Boston University and a role in product, I work where design and engineering meet, building
-              AI-powered tools that make everyday tasks feel effortless.
+              I'm a product engineer and designer with a computer science degree from Boston University. I
+              take products from research and journey maps to interfaces and code.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a

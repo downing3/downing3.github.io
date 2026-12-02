@@ -13,7 +13,7 @@ function SiteFooter({ tone = "dark", bordered = true }) {
       >
         <p>© {new Date().getFullYear()} Naomi Mendocino Downing</p>
         <div className="flex gap-6">
-          <a className="link-underline" href="mailto:downing3@bu.edu">Email</a>
+          <a className="link-underline" href="mailto:naomidowning07@gmail.com">Email</a>
           <a className="link-underline" href="https://www.linkedin.com/in/naomi-downing">LinkedIn</a>
           <a className="link-underline" href="https://github.com/downing3">GitHub</a>
           <a className="link-underline" href={resume} download="naomidowning-resume.pdf">Résumé</a>

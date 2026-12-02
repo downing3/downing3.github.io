@@ -5,7 +5,7 @@ import bg from "../Assets/Images/main.png";
 import resume from "../Assets/Files/Resume.pdf";
 
 const links = [
-  { label: "Email", value: "downing3@bu.edu", href: "mailto:downing3@bu.edu" },
+  { label: "Email", value: "naomidowning07@gmail.com", href: "mailto:naomidowning07@gmail.com" },
   { label: "LinkedIn", value: "in/naomi-downing", href: "https://www.linkedin.com/in/naomi-downing" },
   { label: "GitHub", value: "downing3", href: "https://github.com/downing3" },
   { label: "Résumé", value: "Download PDF", href: resume, download: "naomidowning-resume.pdf" },
