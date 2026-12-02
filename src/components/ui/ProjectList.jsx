@@ -10,7 +10,7 @@ function ProjectList() {
         <li key={p.to} className={i === 0 ? "md:col-span-2" : ""}>
           <Link to={p.to} className="group block">
             <div
-              className={`overflow-hidden rounded-sm border border-line bg-[#EDE8E0] ${
+              className={`overflow-hidden rounded-sm border border-line bg-[#F4F4F4] ${
                 i === 0 ? "aspect-[16/8]" : "aspect-[4/3]"
               }`}
             >
