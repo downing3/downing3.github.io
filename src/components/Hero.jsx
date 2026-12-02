@@ -35,11 +35,11 @@ function Hero() {
       <section className="mx-auto max-w-page px-6 pt-12 sm:px-10 sm:pt-16">
         <div className="flex justify-between font-sans font-medium text-[0.7rem] uppercase leading-relaxed tracking-[0.1em] text-muted">
           <p>
-            Code
+            Product design
             <br />
-            Design
+            Front-end development
             <br />
-            Curiosity
+            Photography
           </p>
           <p className="text-right">
             Portfolio
@@ -75,9 +75,8 @@ function Hero() {
           <p className="eyebrow text-muted lg:col-span-3">[ Hello ]</p>
           <div className="lg:col-span-8">
             <p className="font-display text-3xl font-medium leading-[1.12] tracking-[-0.03em] sm:text-[2.6rem]">
-              I build things end to end, from the research to the interface to the code under it. With a computer science
-              degree from Boston University and a role in product, I work where design and engineering meet, building
-              AI-powered tools that make everyday tasks feel effortless.
+              I'm a product designer and front-end developer with a computer science degree from Boston University. I
+              take products from research and journey maps to interfaces and code.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a
