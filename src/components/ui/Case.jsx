@@ -197,7 +197,7 @@ export function Note({ label = "Note", children }) {
 
 /** Primary link-style button; pass no href to render a disabled "coming soon" state. */
 export function CaseButton({ href, children, title }) {
-  const base = "inline-flex items-center gap-3 rounded-md border px-5 py-3 font-mono text-xs uppercase tracking-[0.08em] transition-colors";
+  const base = "inline-flex items-center gap-3 rounded-md border px-5 py-3 font-sans font-medium text-xs uppercase tracking-[0.1em] transition-colors";
   if (!href) {
     return (
       <span title={title} aria-disabled="true" className={`${base} cursor-not-allowed border-line text-muted`}>
