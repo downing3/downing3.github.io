@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import trees from "../Assets/Images/trees.png";
+import procureTile from "../Assets/Images/covers/procuretopay.webp";
 import scoutTile from "../Assets/Images/scout/direction-d-glass-sticker.webp";
 import dibsTile from "../Assets/Images/covers/dibs-mobile.webp";
 import SiteNav from "./ui/SiteNav";
@@ -35,11 +35,11 @@ function Hero() {
       <section className="mx-auto max-w-page px-6 pt-12 sm:px-10 sm:pt-16">
         <div className="flex justify-between font-sans font-medium text-[0.7rem] uppercase leading-relaxed tracking-[0.1em] text-muted">
           <p>
-            Product design
+            Code
             <br />
-            Front-end development
+            Design
             <br />
-            Photography
+            Curiosity
           </p>
           <p className="text-right">
             Portfolio
@@ -51,7 +51,7 @@ function Hero() {
         <h1 className="mt-10 font-display text-[clamp(3rem,11.5vw,10rem)] font-semibold leading-[0.9] tracking-[-0.055em]">
           <span className="flex flex-wrap items-center gap-x-[0.18em]">
             Naomi
-            <Tile to="/photography" src={trees} alt="Photography" index="(01) Photography" />
+            <Tile to="/procuretopay" src={procureTile} alt="Procure to Pay case study" index="(01) Procure to Pay" />
           </span>
           <span className="flex flex-wrap items-center gap-x-[0.18em] sm:pl-[0.4em]">
             <Tile to="/scout" src={scoutTile} alt="Scout case study" index="(02) Scout" />
@@ -75,8 +75,9 @@ function Hero() {
           <p className="eyebrow text-muted lg:col-span-3">[ Hello ]</p>
           <div className="lg:col-span-8">
             <p className="font-display text-3xl font-medium leading-[1.12] tracking-[-0.03em] sm:text-[2.6rem]">
-              I'm a product designer and front-end developer with a computer science degree from Boston University. I
-              take products from research and journey maps to interfaces and code.
+              I build things end to end, from the research to the interface to the code under it. With a computer science
+              degree from Boston University and a role in product, I work where design and engineering meet, building
+              AI-powered tools that make everyday tasks feel effortless.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a
