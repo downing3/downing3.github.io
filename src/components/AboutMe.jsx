@@ -1,77 +1,83 @@
 import React from "react";
-import WhiteNavbar from "./WhiteNavbar";
+import SiteNav from "./ui/SiteNav";
+import SiteFooter from "./ui/SiteFooter";
 import img from "../Assets/Images/IMG_4178.png";
+
+const sections = [
+  {
+    title: "Education",
+    items: [
+      { head: "Boston University (2020–2024)", body: "B.A. in Computer Science, President of Girls Who Code, Dean's List" },
+      { head: "Cornell University (2019)", body: "Course in Adolescent Development" },
+      { head: "Hong Kong International School (2017–2020)", body: "33 ACT, Junior Varsity Soccer Captain" },
+    ],
+  },
+  {
+    title: "Skills",
+    items: [
+      { head: "Languages & Frameworks", body: "JavaScript, React, HTML, CSS, Python, Java, Go, C, OCaml, Assembly" },
+      {
+        head: "Tools & Platforms",
+        body: "Microsoft Azure DevOps, GitHub, Jira, Miro, Trello, Claude, Claude Skills, Lovable, Figma, Canva, Photoshop, Illustrator, Microsoft Office",
+      },
+    ],
+  },
+  {
+    title: "Interests",
+    items: [
+      { body: "Music, some of my favorite artists are: Bon Iver, Phoebe Bridgers, and Lorde." },
+      { body: 'Reading memoirs, one of my favorites is "The Glass Castle" by Jeannette Walls.' },
+      { body: "Crocheting, I have created a sweater, scarves, and mittens." },
+      { body: "Video Production/Photography" },
+    ],
+  },
+  {
+    title: "Top Three",
+    items: [
+      { head: "Song", body: "Just Like Heaven by The Cure" },
+      { head: "Movie", body: "Good Will Hunting" },
+      { head: "Book", body: "Heart the Lover by Lily King" },
+    ],
+  },
+];
 
 function AboutMe() {
   return (
-    <>
-      <div className="relative min-h-screen bg-black"
-           style={{
-             backgroundImage: `url(${img}), url(../Assets/Images/IMG_4178.png)`,
-             backgroundSize: '200px auto, cover', 
-             backgroundRepeat: 'no-repeat, no-repeat',
-             backgroundPosition: '60% center, center center' 
-           }}>
-        <div className="fixed top-0 left-0 right-0 z-50">
-          <WhiteNavbar />
-        </div>
-        <div className="flex flex-col items-center justify-center pt-24 pb-8">
-          <div className="container mx-auto flex">
-            <div className="text-left ml-24">         
+    <div className="min-h-screen bg-paper text-ink">
+      <SiteNav tone="dark" />
+      <main className="mx-auto max-w-page px-6 pb-24 pt-16 sm:px-10 sm:pt-24">
+        <div className="grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <p className="eyebrow text-muted">About</p>
+            <h1 className="mt-6 font-display text-6xl leading-none sm:text-7xl">
+              Hi, I'm <em>Naomi.</em>
+            </h1>
+            <figure className="mt-12 lg:sticky lg:top-28">
+              <img src={img} alt="A family walking hand in hand down a tree-lined street" className="w-full rounded-sm" />
+            </figure>
+          </div>
 
-              <div className="text-white mb-6 p-4">
-                <p className="text-3xl sm:text-2xl md:text-3xl lg:text-3xl font-thin">
-                  Education
-                </p>
-                <p className="mt-2 font-light">
-                  <span className="text-lg">- Boston University (2020-2024)</span><br />
-                  <span className="text-md ml-4">B.A. in Computer Science, President of Girls Who Code, Dean's List</span><br />
-                  <span className="text-lg mt-3">- Cornell University (2019)</span><br />
-                  <span className="text-md ml-4">Course in Adolescent Development</span><br />
-                  <span className="text-lg mt-3">- Hong Kong International School (2017-2020)</span><br />
-                  <span className="text-md ml-4">33 ACT, Junior Varsity Soccer Captain</span>
-                </p>
-              </div>
-
-              <div className="text-white mb-6 p-4">
-                <p className="text-3xl sm:text-2xl md:text-3xl lg:text-3xl font-thin">
-                  Skills
-                </p>
-                <p className="mt-2 font-light">
-                  <span className="text-lg">- Languages & Frameworks</span><br />
-                  <span className="text-md ml-4">JavaScript, React, HTML, CSS, Python, Java, Go, C, OCaml, Assembly</span><br />
-                  <span className="text-lg mt-3">- Tools & Platforms</span><br />
-                  <span className="text-md ml-4">Microsoft Azure DevOps, GitHub, Jira, Miro, Trello, Claude, Claude Skills, Lovable, Figma, Canva, Photoshop, Illustrator, Microsoft Office</span>
-                </p>
-              </div>
-
-              <div className="text-white mb-6 p-4">
-                <p className="text-3xl sm:text-2xl md:text-3xl lg:text-3xl font-thin">
-                  Interests
-                </p>
-                <p className="text-lg mt-2 font-light">
-                  - Music, some of my favorite artists are: Bon Iver, Phoebe Bridgers, and Lorde.<br />
-                  - Reading memoirs, one of my favorites is "The Glass Castle" by Jeannette Walls.<br />
-                  - Crocheting, I have created a sweater, scarves, and mittens.<br />
-                  - Video Production/Photography
-                </p>
-              </div>
-
-              <div className="text-white mb-6 p-4">
-                <p className="text-3xl sm:text-2xl md:text-3xl lg:text-3xl font-thin">
-                  Top Three
-                </p>
-                <p className="text-lg mt-2 font-light">
-                  - Song: Just Like Heaven by The Cure<br />
-                  - Movie: Good Will Hunting<br />
-                  - Book: Heart the Lover by Lily King
-                </p>
-              </div>
-            </div>
+          <div className="lg:col-span-6 lg:col-start-7 lg:pt-28">
+            {sections.map((s) => (
+              <section key={s.title} className="border-t border-line pb-12 pt-6">
+                <h2 className="eyebrow text-muted">{s.title}</h2>
+                <ul className="mt-6 space-y-5">
+                  {s.items.map((it, i) => (
+                    <li key={i}>
+                      {it.head && <p className="font-display text-2xl leading-snug">{it.head}</p>}
+                      <p className={it.head ? "mt-1 leading-relaxed text-ink/75" : "text-[1.05rem] leading-relaxed text-ink/85"}>
+                        {it.body}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))}
           </div>
         </div>
-      </div>
-    </>
+      </main>
+      <SiteFooter />
+    </div>
   );
 }
 

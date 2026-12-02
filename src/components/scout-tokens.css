@@ -1,0 +1,65 @@
+/* Copied from the Scout design handoff (design/tokens.css, Direction D "Glass sticker").
+   Used only on the Scout case study page. Fonts are loaded in public/index.html. */
+/* Scout design tokens (Direction D, "Glass sticker")
+   Source of truth for colors, type, radii and glass. Matches the hi-fi screens in ./screens. */
+
+
+:root {
+  /* Color */
+  --scout-magenta: #A3367F;        /* plenty badges, primary buttons, selected chips, wordmark pill (carries text) */
+  --scout-magenta-bright: #C552A3; /* decorative shapes only, never under text */
+  --scout-yellow: #FFF27A;         /* text on magenta; few-left badge; filter toggle */
+  --scout-plum: #7A1F5C;           /* text on yellow and pink; links; can't-check dashed border */
+  --scout-pink: #F2AEE0;           /* starburst fills; adjacent-size pill */
+  --scout-coral: #D9603F;          /* few-left starburst; decorative shapes */
+  --scout-ink: #1E1418;            /* body text */
+  --scout-muted: #5E4A53;          /* captions, "checked N min ago" */
+  --scout-ground: #FBF7F3;         /* popup background */
+  --scout-chip-border: rgba(163, 54, 127, 0.25);
+
+  /* Type */
+  --scout-font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --scout-font-accent: "Instrument Serif", Georgia, serif; /* italic, one accent word per headline */
+  --scout-weight-regular: 500;
+  --scout-weight-medium: 600;
+  --scout-weight-bold: 800;
+  --scout-headline-tracking: -0.03em;
+  --scout-eyebrow-tracking: 0.12em;  /* small caps labels, 11px, weight 600 */
+
+  /* Radius */
+  --scout-radius-pill: 999px;
+  --scout-radius-panel: 28px;
+  --scout-radius-card: 24px;
+  --scout-radius-row: 16px;
+  --scout-radius-chip: 12px;
+
+  /* Glass */
+  --scout-glass-fill: rgba(255, 255, 255, 0.55);   /* never below 0.55 so text stays readable */
+  --scout-glass-row: rgba(255, 255, 255, 0.66);
+  --scout-glass-border: 1px solid rgba(255, 255, 255, 0.8);
+  --scout-glass-blur: blur(28px) saturate(160%);
+  --scout-glass-shadow: 0 24px 60px rgba(60, 20, 40, 0.2);
+}
+
+/* Helpers */
+.scout-glass {
+  background: var(--scout-glass-fill);
+  backdrop-filter: var(--scout-glass-blur);
+  -webkit-backdrop-filter: var(--scout-glass-blur);
+  border: var(--scout-glass-border);
+  box-shadow: var(--scout-glass-shadow);
+}
+
+.scout-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px 4px 4px;
+  border-radius: var(--scout-radius-pill);
+  font: var(--scout-weight-bold) 13px/1.2 var(--scout-font);
+}
+.scout-badge--plenty { background: var(--scout-magenta); color: var(--scout-yellow); }
+.scout-badge--few { background: var(--scout-yellow); color: var(--scout-plum); }
+.scout-badge--none { background: rgba(255, 255, 255, 0.85); color: #3E2C34; font-weight: var(--scout-weight-medium); padding: 6px 12px; }
+.scout-badge--adjacent { background: var(--scout-pink); color: var(--scout-plum); padding: 6px 12px; }
+.scout-badge--unknown { background: #FFFFFF; color: #3E2C34; border: 1.5px dashed var(--scout-plum); font-weight: var(--scout-weight-medium); padding: 5px 11px; }

@@ -1,5 +1,6 @@
 import React from "react";
-import RedNavbar from "./WhiteNavbar";
+import SiteNav from "./ui/SiteNav";
+import SiteFooter from "./ui/SiteFooter";
 import beachImg from "../Assets/Images/beach.png";
 import snowImg from "../Assets/Images/snow.png";
 import fijiBeach from "../Assets/Images/fijiBeach.png";
@@ -9,7 +10,6 @@ import clothes from "../Assets/Images/clothes.png";
 import sky from "../Assets/Images/sky.png";
 import fiji from "../Assets/Images/fiji.png";
 import camp from "../Assets/Images/camp.png";
-import DarkFooter from "./DarkFooter";
 import ivanmiami from "../Assets/Images/ivanmiami.JPG";
 import bostonsnow from "../Assets/Images/bostonsnow.JPG";
 import miamisun from "../Assets/Images/miamisun.JPG";
@@ -53,35 +53,23 @@ function Photography() {
   ];
 
   return (
-    <div
-      className="h-screen flex flex-col justify-center"
-      style={{
-        backgroundSize: "80%", 
-        backgroundPosition: "center", 
-        backgroundRepeat: "no-repeat", 
-        backgroundColor: "black",
-      }}
-    >
-      <RedNavbar />
-      <div className="flex-1 overflow-y-scroll">
-        <div className="grid grid-cols-2 gap-4 p-4">
+    <div className="min-h-screen bg-[#0f0e0d] text-white">
+      <SiteNav tone="light" />
+      <main className="mx-auto max-w-page px-6 pb-16 pt-16 sm:px-10 sm:pt-20">
+        <p className="eyebrow text-white/60">Personal work</p>
+        <h1 className="mt-6 font-display text-6xl leading-none sm:text-8xl">
+          Photography
+        </h1>
+        <div className="mt-16 columns-1 gap-6 sm:columns-2 lg:columns-3">
           {images.map((image) => (
-            <div key={image.alt} className="w-full">
-              <img
-                src={image.src}
-                className="w-full h-auto object-cover"
-                alt={image.alt}
-              />
-              <p className="text-center font-light text-white bg-transparent mt-4">
-                {image.caption}
-              </p>
-            </div>
+            <figure key={image.alt} className="mb-8 break-inside-avoid">
+              <img src={image.src} className="w-full" alt={image.alt} loading="lazy" />
+              <figcaption className="mt-3 text-sm text-white/60">{image.caption}</figcaption>
+            </figure>
           ))}
         </div>
-      </div>
-      <div>
-        <DarkFooter />
-      </div>
+      </main>
+      <SiteFooter tone="light" />
     </div>
   );
 }
