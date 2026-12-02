@@ -5,10 +5,10 @@ module.exports = {
     extend: {
       colors: {
         // Site palette
-        paper: "#FFFFFF",
-        ink: "#191714",
-        muted: "#6B645C",
-        line: "#E6E6E6",
+        paper: "#0B0B0B",
+        ink: "#FFFFFF",
+        muted: "#9A9A9A",
+        line: "#2A2A2A",
         accent: "#AA4646",
         // Legacy names, kept so older classes still resolve
         buttons: "#AA4646",
