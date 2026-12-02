@@ -8,7 +8,6 @@ const sections = [
     title: "Education",
     items: [
       { head: "Boston University (2020–2024)", body: "B.A. in Computer Science, President of Girls Who Code, Dean's List" },
-      { head: "Cornell University (2019)", body: "Course in Adolescent Development" },
       { head: "Hong Kong International School (2017–2020)", body: "33 ACT, Junior Varsity Soccer Captain" },
     ],
   },
