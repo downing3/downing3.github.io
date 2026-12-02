@@ -58,7 +58,7 @@ function Hero() {
             Mendocino
           </span>
           <span className="flex flex-wrap items-center gap-x-[0.18em]">
-            <em className="not-italic text-accent">Downing</em>
+            <span>Downing</span>
             <Tile
               to="/dibstwo"
               src={dibsTile}
