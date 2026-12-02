@@ -1,35 +1,47 @@
 import React from "react";
-import WhiteNavbar from "./WhiteNavbar";
+import SiteNav from "./ui/SiteNav";
+import SiteFooter from "./ui/SiteFooter";
 import bg from "../Assets/Images/main.png";
 import resume from "../Assets/Files/Resume.pdf";
-import "./Contact.css"; // Ensure this CSS file has the correct styling
+
+const links = [
+  { label: "Email", value: "downing3@bu.edu", href: "mailto:downing3@bu.edu" },
+  { label: "LinkedIn", value: "in/naomi-downing", href: "https://www.linkedin.com/in/naomi-downing" },
+  { label: "GitHub", value: "downing3", href: "https://github.com/downing3" },
+  { label: "Résumé", value: "Download PDF", href: resume, download: "naomidowning-resume.pdf" },
+];
 
 function Contact() {
   return (
-    <div
-      className="flex flex-col min-h-screen justify-center items-center bg-cover bg-center"
-      style={{ backgroundImage: `url(${bg})` }}
-    >
-      <div className="fixed top-0 left-0 right-0">
-        <WhiteNavbar />
-      </div>
-      <div className="text-center hover-effect">
-        {/* Use similar button/link styles as in Hero and Projects */}
-        <a
-          href="mailto:downing3@bu.edu" 
-          className="contact-link mb-4"
-        >
-          downing3@bu.edu
-        </a>
-        <a className="contact-link mb-4" href="https://www.linkedin.com/in/naomi-downing">
-          LinkedIn
-        </a>
-        <a className="contact-link mb-4" href="https://github.com/downing3">
-          GitHub
-        </a>
-        <a className="contact-link mb-4" href={resume} download="NaomiDowning-Resume">
-          Resume
-        </a>
+    <div className="relative flex min-h-[100svh] flex-col bg-cover bg-center" style={{ backgroundImage: `url(${bg})` }}>
+      <div className="absolute inset-0 bg-black/55" aria-hidden="true" />
+      <SiteNav tone="light" overlay />
+      <main className="relative mx-auto mt-auto w-full max-w-page px-6 pb-10 pt-32 text-white sm:px-10">
+        <p className="eyebrow text-white/75">Contact</p>
+        <h1 className="mt-6 max-w-4xl font-display text-6xl leading-[0.95] sm:text-8xl">
+          Let's <em>talk.</em>
+        </h1>
+        <ul className="mt-14 border-t border-white/25">
+          {links.map((l) => (
+            <li key={l.label} className="border-b border-white/25">
+              <a
+                href={l.href}
+                download={l.download}
+                target={l.download || l.href.startsWith("mailto") ? undefined : "_blank"}
+                rel="noopener noreferrer"
+                className="group flex items-baseline justify-between gap-6 py-5"
+              >
+                <span className="eyebrow text-white/70">{l.label}</span>
+                <span className="min-w-0 break-words text-right font-display text-2xl group-hover:text-accent sm:text-4xl">
+                  {l.value} <span aria-hidden="true" className="text-xl">↗</span>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </main>
+      <div className="relative">
+        <SiteFooter tone="light" bordered={false} />
       </div>
     </div>
   );
