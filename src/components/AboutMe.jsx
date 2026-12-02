@@ -26,7 +26,7 @@ const sections = [
     items: [
       { body: "Music, some of my favorite artists are: Bon Iver, Phoebe Bridgers, and Lorde." },
       { body: 'Reading memoirs, one of my favorites is "The Glass Castle" by Jeannette Walls.' },
-      { body: "Crocheting, I have created a sweater, scarves, and mittens." },
+      { body: "Travelling, Fiji and Copenhagen are two of my favorite places I've visited." },
       { body: "Video Production/Photography" },
     ],
   },
