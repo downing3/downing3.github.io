@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import procureTile from "../Assets/Images/covers/procuretopay.webp";
+import clothesline from "../Assets/Images/clothes.png";
 import scoutTile from "../Assets/Images/scout/direction-d-glass-sticker.webp";
 import dibsTile from "../Assets/Images/covers/dibs-mobile.webp";
 import SiteNav from "./ui/SiteNav";
@@ -51,7 +51,7 @@ function Hero() {
         <h1 className="mt-10 font-display text-[clamp(3rem,11.5vw,10rem)] font-semibold leading-[0.9] tracking-[-0.055em]">
           <span className="flex flex-wrap items-center gap-x-[0.18em]">
             Naomi
-            <Tile to="/procuretopay" src={procureTile} alt="Procure to Pay case study" index="(01) Procure to Pay" />
+            <Tile to="/photography" src={clothesline} alt="Photography" index="(01) Photography" />
           </span>
           <span className="flex flex-wrap items-center gap-x-[0.18em] sm:pl-[0.4em]">
             <Tile to="/scout" src={scoutTile} alt="Scout case study" index="(02) Scout" />
