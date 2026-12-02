@@ -35,11 +35,11 @@ function Hero() {
       <section className="mx-auto max-w-page px-6 pt-12 sm:px-10 sm:pt-16">
         <div className="flex justify-between font-sans font-medium text-[0.7rem] uppercase leading-relaxed tracking-[0.1em] text-muted">
           <p>
-            Product design
+            Code
             <br />
-            Front-end development
+            Design
             <br />
-            Photography
+            Curiosity
           </p>
           <p className="text-right">
             Portfolio
